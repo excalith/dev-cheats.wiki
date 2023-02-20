@@ -1,3 +1,5 @@
+Thanks for your interest in contributing Dev Cheats! This guideline is more detailed version of contribution guideline, including data structures to help you speed up the process.
+
 ## Issues
 ### Reporting Bugs
 Before creating bug reports, please perform a [cursory search](https://github.com/excalith/dev-cheats/issues) to see if the problem has already been reported. If it has **and the issue is still open**, add a comment to the existing issue instead of opening a new one. When you are creating a bug report, please select `bug report` template and include as many details as possible. The information it asks for will help maintainers resolve it faster.
