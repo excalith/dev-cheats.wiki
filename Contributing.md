@@ -7,13 +7,18 @@ In order to contribute to the source of the project
 2. Use [commit messages](#commit-messages) guideline for your commits.
 3. Send a pull request to the `main` branch using the [pull request](#pull-requests) guideline.
 
-### New Documents
+### Adding / Editing Documents
 I really appreciate contributions in the form of new documents to the project. If you'd like to add a new document, please follow these steps:
 
+#### Adding Document
 1. Create a new `json` file in the `public/data/docs` folder using the app's name as the file name. Please use `kebab-case` for the file name. You can use the [template.json](template.json) file as a starting point.
 2. Add the name of the new command to the `public/data/list.json` file to enable autosuggest functionality.
 
-**Main Structure**
+#### Editing Documents
+Locate the document you want to edit within `public/data/docs` folder
+
+#### Data Structures
+**Main**
 ```js
 {
    "meta":{
