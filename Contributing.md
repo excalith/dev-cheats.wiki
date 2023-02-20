@@ -1,5 +1,20 @@
 > This guideline is dedicated to source code contributions. Please check [contribution guideline](https://github.com/excalith/dev-cheats/blob/main/.github/CONTRIBUTING.md) for more details.
 
+## Issues
+### Reporting Bugs
+Before creating bug reports, please perform a [cursory search](https://github.com/excalith/dev-cheats/issues) to see if the problem has already been reported. If it has **and the issue is still open**, add a comment to the existing issue instead of opening a new one. When you are creating a bug report, please select `bug report` template and include as many details as possible. The information it asks for will help maintainers resolve it faster.
+
+> **Note:** If you find a **Closed** issue that seems like it is the same thing that you're experiencing, open a new issue and include a link to the original issue in the body of your new one.
+
+
+### Suggesting Enhancements
+Before suggesting an enhancement, please perform a [cursory search](https://github.com/excalith/dev-cheats/issues) to see if the suggestion has already been submitted. Otherwise, please select `feature request` template.
+
+* **User a clear descriptive title** for the suggestion
+* **Describe the current behavior** and **explain which behavior you expected to see instead** and why
+* **Do not request complicated commands** since this project is to help people get the basic commands
+
+
 ## Contributing To Source Code
 
 In order to contribute to the source of the project
