@@ -93,7 +93,7 @@ Locate the document you want to edit within `public/data/docs` folder
 
 
 
-### New Features / Enhancements
+### New Enhancements
 Any new features or enhancements should be discussed in an issue first. If you'd like to work on a new feature or enhancement, please follow these steps:
 
 1. Create a new issue and describe the feature or enhancement you'd like to work on.
