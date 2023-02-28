@@ -22,8 +22,8 @@ Locate the document you want to edit within `public/data/docs` folder
    "meta":{
       "title":"git", // CLI App name in kebab-case (ie. git)
       "contribs":[ "github_username1", "github_username2" ] // Contributor's GitHub usernames
+      "complexity":[ "Basic", "Normal", "Advanced" ], // Complexity of the commands can be configured here
    },
-   "complexity":[ "Basic", "Normal", "Advanced" ], // Complexity of the commands can be configured here
    "categories":[
       {
          // Category data explained below. Multiple categories are allowed
